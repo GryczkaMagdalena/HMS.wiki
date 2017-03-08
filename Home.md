@@ -26,8 +26,24 @@ He is responsible for the communication in the team. He is also responsible for 
 
 
 ## 4. Backend Technologies.
-
-
+### Description
+Back-end will be completely separated from front-end in form of HTML pages covered with CSS and JavaScript. 
+This part of application will focus on being efficient, reliable and able to take many requests at once. 
+It will be written in ASP.NET technology involving brand-new variant of this framework - ASP.NET Core, 
+which can be executed on every platform - Mac, Linux and Windows. 
+### Technologies
+#### ASP.NET Core 
+* C# programming language
+* Web Service scheme - REST API
+* Grunt based Nuget packages management 
+#### Database
+* MSSQL on SQL Express
+* Entity Framework with Code-First method
+#### Other
+* Microsoft Identity package for User Accounts and Authentication
+* Amazon Web Services as deployment service
+* Team Services (Visual Studio Online) as Continous Integration system for builds
+ 
 
 ## 5. Important urls.
 
