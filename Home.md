@@ -36,9 +36,11 @@ which can be executed on every platform - Mac, Linux and Windows.
 * C# programming language
 * Web Service scheme - REST API
 * Grunt based Nuget packages management 
+
 ### Database
 * MSSQL on SQL Express
 * Entity Framework with Code-First method
+
 ### Other
 * Microsoft Identity package for User Accounts and Authentication
 * Amazon Web Services as deployment service
