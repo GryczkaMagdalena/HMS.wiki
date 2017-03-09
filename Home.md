@@ -22,12 +22,39 @@ He is responsible for the communication in the team. He is also responsible for 
 
 
 ## 3. Frontend Technologies.
+### Description
+On the Frontend side we'll build a Singla Page Application (SPA) in the advanced AureliaJS Framework. This part of our whole system will cover the proper User Interface and provide the best User Experience. 
 
+### Aurelia seed
+* Aurelia CLI
 
+### Package Manager
+* Node Package Manager (NPM)
+
+### JS Pre-processor (Transpiler)
+* TypeScript
+
+### Linter
+* TSLint
+
+### Bundler
+* RequireJS
+
+### Taskrunner
+* Aurelia CLI
+
+### Javascript parser/compressor/beautifier
+* UglifyJS
+
+### CSS Pre-processor
+* Sass/SCSS
+
+### CSS Framework
+* Bootstrap
 
 ## 4. Backend Technologies.
 ### Description
-Back-end will be completely separated from front-end in form of HTML pages covered with CSS and JavaScript. 
+Backend will be completely separated from front-end in form of HTML pages covered with CSS and JavaScript. 
 This part of application will focus on being efficient, reliable and able to take many requests at once. 
 It will be written in ASP.NET technology involving brand-new variant of this framework - ASP.NET Core, 
 which can be executed on every platform - Mac, Linux and Windows. 
