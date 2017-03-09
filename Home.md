@@ -26,31 +26,31 @@ He is responsible for the communication in the team. He is also responsible for 
 On the Frontend side we'll build a Singla Page Application (SPA) in the advanced AureliaJS Framework. This part of our whole system will cover the proper User Interface and provide the best User Experience. 
 
 ### Aurelia seed
-* Aurelia CLI
+* [Aurelia CLI](https://github.com/aurelia/cli)
 
 ### Package Manager
-* Node Package Manager (NPM)
+* [Node Package Manager (NPM)](https://www.npmjs.com/)
 
 ### JS Pre-processor (Transpiler)
-* TypeScript
+* [TypeScript](https://www.typescriptlang.org/)
 
 ### Linter
-* TSLint
+* [TSLint](https://palantir.github.io/tslint/)
 
 ### Bundler
-* RequireJS
+* [RequireJS](http://requirejs.org/)
 
 ### Taskrunner
-* Aurelia CLI
+* Aurelia CLI's configured [Gulp](http://gulpjs.com/)
 
 ### Javascript parser/compressor/beautifier
-* UglifyJS
+* [UglifyJS](https://github.com/mishoo/UglifyJS)
 
 ### CSS Pre-processor
-* Sass/SCSS
+* [Sass/SCSS](http://sass-lang.com/)
 
 ### CSS Framework
-* Bootstrap
+* [Bootstrap](http://getbootstrap.com/)
 
 ## 4. Backend Technologies.
 ### Description
