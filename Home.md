@@ -23,7 +23,7 @@ He is responsible for the communication in the team. He is also responsible for 
 
 ## 3. Frontend Technologies.
 ### Description
-On the Frontend side we'll build a Singla Page Application (SPA) in the advanced [AureliaJS Framework](http://aurelia.io/). This part of our whole system will cover the proper User Interface and provide the best User Experience. 
+On the Frontend side we'll build a Single Page Application (SPA) in the advanced [AureliaJS Framework](http://aurelia.io/). This part of our project will cover the User Interface and provide the best User Experience. 
 
 ### Aurelia seed
 * [Aurelia CLI](https://github.com/aurelia/cli)
