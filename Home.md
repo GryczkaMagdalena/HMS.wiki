@@ -1,9 +1,8 @@
 # Introduction
 
 ## 1. Introduction. 
-[Wstęp, krótki opis projektu. Co on będzie robił, do czego ma służyć, komu ma ulżyć w cierpieniach. - Magdalena Gy]
-
-
+Our goal is to create the Hotel Management System (HMS), which will improve hotel management on the administration level and help guests to contact with the service. Guests can use our system to summon cleaning service, or notify any room defects.
+In big shortcut - we want to create application which will not only improve communication between guests and staff, but will also enable dynamic distribution of internal tasks, to assure their solution for reported problem in the fastest way.
 
 ## 2. Team.
 
